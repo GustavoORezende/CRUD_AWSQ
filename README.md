@@ -11,7 +11,7 @@ Ensinar de forma lúdica e visual os conceitos fundamentais de:
 
 ## 🚀 Demo
 
-[Ver aplicação funcionando](https://seu-usuario.github.io/crud-animais-educativo)
+[Ver aplicação funcionando](https://gustavoorezende.github.io/CRUD_AWSQ)
 
 ## ✨ Funcionalidades
 
@@ -33,7 +33,7 @@ Ensinar de forma lúdica e visual os conceitos fundamentais de:
 
 1. Clone o repositório:
 ```bash
-git clone https://github.com/seu-usuario/crud-animais-educativo.git
+git clone https://github.com/GustavoORezende/CRUD_AWSQ.git
 ```
 
 2. Abra o arquivo `index.html` no navegador

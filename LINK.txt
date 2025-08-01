@@ -1,0 +1,14 @@
+🌐 LINK DA APLICAÇÃO (após deploy):
+
+https://SEU-USUARIO-GITHUB.github.io/crud-animais-educativo
+
+📋 SUBSTITUA "SEU-USUARIO-GITHUB" pelo seu username real do GitHub
+
+Exemplo:
+- Se seu usuário for "joaosilva" → https://joaosilva.github.io/crud-animais-educativo
+- Se seu usuário for "maria123" → https://maria123.github.io/crud-animais-educativo
+
+⚠️ O link só funcionará DEPOIS de:
+1. Criar repositório: crud-animais-educativo
+2. git push origin main
+3. Ativar GitHub Pages nas configurações
