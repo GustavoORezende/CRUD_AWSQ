@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐾 Coleção de Animais - Aprendendo CRUD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🐾 Minha Coleção de Animais</h1>
+            <p>Aprenda sobre CRUD e métodos HTTP brincando!</p>
+        </header>
+
+        <div class="crud-explanation">
+            <h2>🎓 O que é CRUD?</h2>
+            <div class="crud-cards">
+                <div class="card create">
+                    <h3>C - CREATE (Criar)</h3>
+                    <p>📝 Adicionar novos animais</p>
+                    <span class="http-method">POST</span>
+                </div>
+                <div class="card read">
+                    <h3>R - READ (Ler)</h3>
+                    <p>👀 Ver todos os animais</p>
+                    <span class="http-method">GET</span>
+                </div>
+                <div class="card update">
+                    <h3>U - UPDATE (Atualizar)</h3>
+                    <p>✏️ Mudar informações</p>
+                    <span class="http-method">PUT</span>
+                </div>
+                <div class="card delete">
+                    <h3>D - DELETE (Deletar)</h3>
+                    <p>🗑️ Remover animais</p>
+                    <span class="http-method">DELETE</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="animal-form">
+            <h2>➕ Adicionar Novo Animal (CREATE)</h2>
+            <form id="animalForm">
+                <input type="text" id="animalName" placeholder="Nome do animal" required>
+                <select id="animalType" required>
+                    <option value="">Escolha o tipo</option>
+                    <option value="🐶">🐶 Cachorro</option>
+                    <option value="🐱">🐱 Gato</option>
+                    <option value="🐰">🐰 Coelho</option>
+                    <option value="🐦">🐦 Pássaro</option>
+                    <option value="🐠">🐠 Peixe</option>
+                </select>
+                <input type="number" id="animalAge" placeholder="Idade" min="1" max="50" required>
+                <button type="submit">Adicionar Animal</button>
+            </form>
+        </div>
+
+        <div class="animals-list">
+            <h2>📋 Meus Animais (READ)</h2>
+            <div id="animalsList"></div>
+        </div>
+
+        <div class="status-message" id="statusMessage"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
